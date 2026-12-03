@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> University Registration System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+        <h1>University Registration System</h1>
+        <p>Student Academic Information Portal</p>
+        </div>
+    </header>
+
+
+<main>
+    <section id="studentSection">
+        <label for="studentSelect"> Select Student</label>
+        <select id="studentSelect">
+              <!--students are added using javascript -->
+            <option value="s001"> Alice-s001</option>
+            <option value="s002"> Bob-s002</option>
+            <option value="s003"> Charlie-s003</option>
+            <option value="s004"> Diana-s004</option>
+        </select>
+
+        <button id="showStudent"> Show Student Information</button>
+
+        <div id="studentInfo">
+            <!-- Student information will be displayed here -->
+        </div>
+    </section>
+
+    <section id="courseElegibility">
+        <h2>Course Eligibility</h2>
+        <label for="courseSelect">Select Course</label>
+        <select id="courseSelect">
+            <option value="CS101">CS101</option>
+            <option value="CS102">CS102</option>
+            <option value="CS201">CS201</option>
+            <option value="CS202">CS202</option>
+            <option value="CS301">CS301</option>
+            <option value="CS302">CS302</option>
+            <option value="CS303">CS303</option>
+            <option value="MATH101">MATH101</option>
+            <option value="MATH201">MATH201</option>
+            <option value="WEB101">WEB101</option>
+        </select>
+        <button id="checkEligibility"> Check Eligibility</button>
+
+        <div id="eligibilityResult">
+            <!-- eligibility results will be displayed here -->
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p> Sergio Martínez Sanz - Programming Languages and Paradigms - Final Project</p>
+</footer>
+</body>
+</html>
