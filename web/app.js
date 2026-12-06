@@ -167,5 +167,4 @@ document
     event.preventDefault();
     const eligible = checkEligibility(student, course);
     displayEligibility(eligible, course);
-    console.log("buton clicked");
   });
