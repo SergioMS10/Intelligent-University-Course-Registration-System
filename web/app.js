@@ -122,6 +122,9 @@ function hasPassed(student, course) {
   return grade >= 60;
 }
 function checkEligibility(student, course) {
+  if (hasPassed(student, course)) {
+    return false;
+  }
   const prereq = prerequisites[course];
   for (let pre of prereq) {
     if (!hasPassed(student, pre)) {
@@ -130,7 +133,7 @@ function checkEligibility(student, course) {
   }
   return true;
 }
-function displayEligibility(eligible, course) {
+function displayEligibility(eligible, course, student) {
   const result = document.querySelector("#eligibilityResult");
   const resultLine = document.createElement("p");
 
@@ -141,6 +144,19 @@ function displayEligibility(eligible, course) {
   } else {
     resultLine.textContent =
       "The student is NOT eligible to enroll in " + course + ".";
+    const prereq = prerequisites[course];
+    const missingPrereqs = [];
+    for (let pre of prereq) {
+      if (!hasPassed(student, pre)) {
+        missingPrereqs.push(pre);
+      }
+    }
+    if (missingPrereqs.length > 0) {
+      const missingLine = document.createElement("p");
+      missingLine.textContent =
+        "Missing prerequisites: " + missingPrereqs.join(", ");
+      resultLine.appendChild(missingLine);
+    }
     resultLine.className = "error";
   }
   result.textContent = " ";
@@ -166,5 +182,5 @@ document
     }
     event.preventDefault();
     const eligible = checkEligibility(student, course);
-    displayEligibility(eligible, course);
+    displayEligibility(eligible, course, student);
   });
