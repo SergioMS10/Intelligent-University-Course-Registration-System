@@ -1,0 +1,26 @@
+# Intelligent University Course Registration System
+
+## Description 
+This project is an intelligent university course registration system that allows students to consult their academic information, verify their eligibility to enroll in courses and calculate their average and GPA. The system is designed using multiple programming paradigms, including logical, functional and imperative programming. 
+
+## Project Structure
+- **web/**: Contains HTML, CSS and JavaScript files for the user interface. 
+- **logic/**: Implementation in Prolog to manage the logic of prerequisites, eligibility and relationships between students and courses.
+- **functional/**: Implementation in Racket for academic calculations such as GPA, average and credits obtained. 
+- **grammar/**: Defines the grammar of the language used for system commands. 
+- **.vscode/**: Configuration of the development environment in Visual Studio Code. 
+
+## Main Functionalities 
+1. **Student Information**: - Shows the enrolled courses, grades, average and GPA. 
+2. **Eligibility Verification**: - Determines if a student can enroll in a course based on their prerequisites. 
+3. **Academic calculations**: - GPA, average, credits obtained and more. 
+
+## Technologies Used 
+- **HTML, CSS, JavaScript**: For the user interface. 
+- **Prolog**: For the logic of prerequisites and eligibility. 
+- **Racket**: For functional academic calculations. 
+- **Visual Studio Code**: As a development environment. 
+
+## How to Run 
+1. Open the `index.html` file in a browser to interact with the user interface. 
+2. Make sure you have Prolog and Racket installed to run the files in `logic/` and `functional/`. 
